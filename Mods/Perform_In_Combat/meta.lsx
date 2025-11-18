@@ -8,14 +8,14 @@
         <node id="ModuleInfo">
           <attribute id="Author" type="LSString" value="Goonsack" />
           <attribute id="CharacterCreationLevelName" type="FixedString" value="" />
-          <attribute id="Description" type="LSString" value="Toggle to perform regardless of what's happening around you, even in the midst of combat." />
-          <attribute id="Folder" type="LSString" value="Perform_In_Combat" />
+          <attribute id="Description" type="LSString" value="Toggle to perform regardless of what's happening around you, even in the midst of combat or on a stroll." />
+          <attribute id="Folder" type="LSString" value="Unrestricted_Musical_Performance" />
           <attribute id="GMTemplate" type="FixedString" value="" />
           <attribute id="LobbyLevelName" type="FixedString" value="" />
           <attribute id="MD5" type="LSString" value="" />
           <attribute id="MainMenuBackgroundVideo" type="FixedString" value="" />
           <attribute id="MenuLevelName" type="FixedString" value="" />
-          <attribute id="Name" type="FixedString" value="Perform_In_Combat" />
+          <attribute id="Name" type="FixedString" value="Unrestricted Music Performance" />
           <attribute id="NumPlayers" type="uint8" value="4" />
           <attribute id="PhotoBooth" type="FixedString" value="" />
           <attribute id="StartupLevelName" type="FixedString" value="" />
