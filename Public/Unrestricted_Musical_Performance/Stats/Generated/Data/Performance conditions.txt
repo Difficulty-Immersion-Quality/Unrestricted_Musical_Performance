@@ -1,0 +1,58 @@
+// ==================================== Performance conditions ====================================
+
+new entry "PERFORM_POSITIVE"
+type "StatusData"
+data "StatusType" "BOOST"
+using "PERFORM_POSITIVE"
+// Exceptional Performance
+// data "DisplayName" "h7181b2afgef4bg4736g9e94gceb949d30369;1"
+// data "RemoveConditions" "not StatusDoesNotInterruptPerform() or not (IsStatusEvent(StatusEvent.OnStatusApplied) or IsStatusEvent(StatusEvent.OnStatusApplied))"
+data "RemoveConditions" "not HasStatus('GOON_PERFORM_TOGGLE')"
+// data "RemoveEvents" "OnSpellCast;OnDamage;OnEquip;OnUnequip;OnMove;OnRemovePerformanceRequest;OnStatusApplied;OnCombatEnded"
+data "RemoveEvents" "OnRemovePerformanceRequest"
+// data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator"
+// data "Sheathing" "Instrument"
+
+new entry "PERFORM_NEGATIVE"
+type "StatusData"
+data "StatusType" "BOOST"
+using "PERFORM_NEGATIVE"
+// Poor Performance
+// data "DisplayName" "h94d5c94ag7a04g4006gbfd3g862065ae2b3d;1"
+// Maybe you'd better stop, before anyone starts throwing rocks.
+// data "Description" "h3b546256g8ae9g4c27g960dg2d570fdf498b;1"
+// data "Icon" "statIcons_PoorPerformance"
+// data "StillAnimationType" "PerformingFail"
+// data "StillAnimationPriority" "Performing"
+// data "SoundStop" "STAT_FailPerform_Stop"
+// data "StackId" "PERFORM"
+// data "RemoveConditions" "not StatusDoesNotInterruptPerform() or not (IsStatusEvent(StatusEvent.OnStatusApplied) or IsStatusEvent(StatusEvent.OnStatusApplied))"
+data "RemoveConditions" "not StatusDoesNotInterruptPerform() or not (IsStatusEvent(StatusEvent.OnStatusApplied) or IsStatusEvent(StatusEvent.OnStatusApplied)) and not HasStatus('GOON_PERFORM_TOGGLE')"
+// data "RemoveEvents" "OnSpellCast;OnDamage;OnEquip;OnUnequip;OnMove;OnStatusApplied;OnCombatEnded;OnRemovePerformanceRequest"
+// data "StatusPropertyFlags" "UnsheathInstrument;DisableCombatlog;Performing"
+// data "StatusEffect" "ce5fd4dd-073c-4646-9148-6cfedeadf871"
+// data "PerformEventName" "Bard_BadPerform_Silence"
+// data "Sheathing" "Instrument"
+
+// ==================================== Performance conditions - The Power
+
+new entry "PERFORM_POSITIVE_THEPOWER"
+type "StatusData"
+data "StatusType" "BOOST"
+using "PERFORM_POSITIVE_THEPOWER"
+// Performing 'The Power'
+// data "DisplayName" "h3d73fd7fg3fe0g4494gadeag3996800c8aa0;5"
+// Playing a tune. Perform the same song nearby to join in.
+// data "Description" "h5b53d9a7gbb11g49f7g9e39ge3350be7e07e;2"
+// data "Icon" "Action_Song_ThePower"
+// data "StillAnimationType" "Performing1"
+// data "StillAnimationPriority" "Performing"
+// data "StackId" "PERFORM"
+// data "RemoveConditions" "not StatusDoesNotInterruptPerform() or not (IsStatusEvent(StatusEvent.OnStatusApplied) or IsStatusEvent(StatusEvent.OnStatusApplied))"
+data "RemoveConditions" "not StatusDoesNotInterruptPerform() or not (IsStatusEvent(StatusEvent.OnStatusApplied) or IsStatusEvent(StatusEvent.OnStatusApplied)) and not HasStatus('GOON_PERFORM_TOGGLE')"
+// data "RemoveEvents" "OnSpellCast;OnDamage;OnEquip;OnUnequip;OnMove;OnRemovePerformanceRequest;OnStatusApplied;OnCombatEnded"
+// data "StatusPropertyFlags" "Performing;UnsheathInstrument;DisableCombatlog"
+// data "StatusEffect" "ca312dc4-39cb-4423-b535-92a6540818ff"
+// data "PerformEventName" "Bard_Perform_ThePower"
+// data "Sheathing" "Instrument"
+

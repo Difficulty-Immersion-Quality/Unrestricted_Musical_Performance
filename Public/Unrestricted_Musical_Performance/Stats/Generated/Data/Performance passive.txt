@@ -1,0 +1,24 @@
+// ==================================== Passive turned into toggle ====================================
+
+new entry "Perform"
+type "PassiveData"
+using "Perform"
+// Perform
+// data "DisplayName" "h82f1ef31gb3c5g43bbgb83agb7cb02148db6;1"
+// Toggle to perform regardless of what's happening around you, even in the midst of combat.
+data "Description" "hf1b12b00g9dedg40dfg8c27gb2223f0cdf3c;1"
+data "Icon" "Action_Song_ThePower"
+// data "Properties" "IsHidden"
+data "Properties" "Highlighted;IsToggled;ToggledDefaultAddToHotbar"
+// data "BoostContext" "OnCreate;OnInventoryChanged;OnProficiencyChange"
+// data "BoostConditions" "not HasInstrumentEquipped(context.Source) and HasProficiency('MusicalInstrument',context.Source)"
+// data "Boosts" "UnlockSpell(Shout_Bard_Perform_Whistle);Tag(MUSIC_VFX_VOCAL)"
+data "ToggleOnFunctors" "ApplyStatus(GOON_PERFORM_TOGGLE,100,-1)"
+data "ToggleOffFunctors" "RemoveStatus(GOON_PERFORM_TOGGLE)"
+
+new entry "GOON_PERFORM_TOGGLE"
+type "StatusData"
+data "StatusType" "BOOST"
+data "StatusPropertyFlags" "DisableOverhead;DisableCombatlog;DisablePortraitIndicator;ApplyToDead;IgnoreResting"
+data "RemoveConditions" "not HasPassive('Perform')"
+data "RemoveEvents" "OnStatusApplied;OnStatusRemoved"
